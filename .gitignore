@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+
+# Bun lockfile (не публикуем; npm install его пересоздаст)
+bun.lockb
+bun.lock
+
+# Локальные override конфиги (не должны попадать в репо)
+.npmrc
+*.local

@@ -1,0 +1,29 @@
+{
+  "name": "@guihal/pi-rich-compaction",
+  "version": "0.1.0",
+  "description": "Rich structured compaction extension for pi-coding-agent. Auto-restores read SKILL.md files into the next session's context.",
+  "type": "module",
+  "main": "src/index.ts",
+  "files": [
+    "src/",
+    "assets/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "bun test tests/"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.79.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3"
+  },
+  "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "compaction",
+    "summary"
+  ],
+  "license": "MIT"
+}
