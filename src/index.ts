@@ -803,7 +803,13 @@ async function runSummarizerBranch(
 	// COMPACTORS_DIR/scripts/ (and bash remains available for them). This
 	// enforces "1 LLM call" structurally: no second turn via tool follow-up.
 	argv.push("--exclude-tools", "read,edit,write,grep,find,ls,glob,project_structure");
-	if (cfg.model ?? ctx.model?.id) argv.push("--model", (cfg.model ?? ctx.model?.id)!);
+	// Model resolution: inherit the CURRENT session model (ctx.model.id) so the
+	// summarizer runs on the same provider/model as the host — a separate
+	// cfg.model can go stale (2026-08-07: minimax-m3-big-context 400 invalid
+	// model name → verdict.json never written → skill-restore silently skipped).
+	// cfg.model is only a fallback when the session has no model.
+	const summarizerModel = ctx.model?.id ?? cfg.model;
+	if (summarizerModel) argv.push("--model", summarizerModel);
 	argv.push("--thinking", cfg.thinking, "--system-prompt", join(COMPACTORS_DIR, cfg.prompt_file));
 
 	const env: Record<string, string | undefined> = {
