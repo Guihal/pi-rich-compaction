@@ -1,0 +1,58 @@
+---
+name: Bug Report
+description: Report a bug or unexpected behaviour
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      description: Where did the problem occur?
+      options:
+        - Bun runtime
+        - jq missing
+        - Peer dependency not resolved
+        - Extension not loading
+        - Other
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report!
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do?
+      placeholder: |
+        1. Installed the extension…
+        2. Ran compaction…
+        3. Observed…
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What actually happened?
+    validations:
+      required: true
+  - type: textarea
+    id: env-details
+    attributes:
+      label: Environment details
+      description: pi version, OS, provider/model, compaction config
+      placeholder: |
+        pi: 0.79.x
+        OS: CachyOS / macOS / …
+        Model: …
+        rich.json: …

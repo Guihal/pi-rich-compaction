@@ -25,5 +25,21 @@
     "compaction",
     "summary"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/Guihal"
+  },
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Guihal/pi-rich-compaction.git"
+  },
+  "homepage": "https://github.com/Guihal/pi-rich-compaction#readme",
+  "bugs": {
+    "url": "https://github.com/Guihal/pi-rich-compaction/issues"
+  }
 }

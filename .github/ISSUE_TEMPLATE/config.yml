@@ -1,0 +1,6 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: pi-coding-agent docs
+    url: https://github.com/earendil-works/pi/tree/main/packages/coding-agent
+    about: Questions about pi-coding-agent itself belong there.
