@@ -1,6 +1,6 @@
 {
   "name": "@guihal/pi-rich-compaction",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rich structured compaction extension for pi-coding-agent. Auto-restores read SKILL.md files into the next session's context.",
   "type": "module",
   "main": "src/index.ts",
